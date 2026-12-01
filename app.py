@@ -12,10 +12,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
-FORWARD_URL = os.environ.get(
-    "FORWARD_URL",
-    "https://api2.cursor.sh/automations/webhook/0511d5c8-df3c-5c58-8fe4-70a7c2df5f8f",
-)
+FORWARD_URL = os.environ.get("FORWARD_URL", "")
 FORWARD_SECRET = os.environ.get("FORWARD_SECRET", "")
 PATH_TOKEN = os.environ.get("PATH_TOKEN", "")
 PORT = int(os.environ.get("PORT", "10000"))
